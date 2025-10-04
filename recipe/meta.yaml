@@ -1,4 +1,4 @@
-{% set version = "31.0.0" %}
+{% set version = "32.0.0" %}
 
 package:
   name: varlink
@@ -6,10 +6,10 @@ package:
 
 source:
   url: https://github.com/varlink/python/archive/{{ version }}.tar.gz
-  sha256: 3c1f0ef71d887717e890a195811569535991863fa21da0c23c176d58f1732ebe
+  sha256: 1b5b384b1b731fd1a16022a15f40f558d41c8022389758f5a163e20fdcc9855e
 
 build:
-  number: 3
+  number: 0
   script:
     - export SETUPTOOLS_SCM_PRETEND_VERSION="$PKG_VERSION"  # [not win]
     - set SETUPTOOLS_SCM_PRETEND_VERSION=%PKG_VERSION%      # [win]
